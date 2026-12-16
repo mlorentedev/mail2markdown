@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/mlorentedev/mail2markdown/compare/v0.4.3...v0.4.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** Update minor and patch updates ([#39](https://github.com/mlorentedev/mail2markdown/issues/39)) ([85bf0d5](https://github.com/mlorentedev/mail2markdown/commit/85bf0d53a3d35b8f214537dac407620957d22c5e))
+
 ## [0.4.3](https://github.com/mlorentedev/mail2markdown/compare/v0.4.2...v0.4.3) (2026-10-03)
 
 
